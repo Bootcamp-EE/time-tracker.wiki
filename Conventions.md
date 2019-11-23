@@ -1,0 +1,1 @@
+* Credentials MUST NOT be put into source control, ever.
