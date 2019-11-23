@@ -12,7 +12,8 @@ export JAVA_HOME=/opt/openjdk-13
 * Every module that can be build or deployed via CI/Cd has a `Jenkinsfile`.
 
 # Docker
-* Every module that can be deployed as a container has a `Dockerfile`.
+* Every module that can be deployed as a container has a `Dockerfile` unless the container is an unmodified standard container.
+* Every module that can be deployed as a container has a `docker-compose.yml` file to provide a standard configuration for container image, name, volume, environment, port mappings, etc.
 
 # Gradle
 We use Gradle via `gradlew` to build Kotlin modules.
